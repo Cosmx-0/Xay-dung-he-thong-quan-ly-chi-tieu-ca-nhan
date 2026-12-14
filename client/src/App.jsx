@@ -20,6 +20,7 @@ import "./App.css";
 
 const Dashboard = lazy(() => import("./pages/Dashboard"));
 const Budget = lazy(() => import("./pages/Budget"));
+const SavingsGoals = lazy(() => import("./pages/SavingsGoals"));
 const Transactions = lazy(() => import("./pages/Transactions"));
 const Categories = lazy(() => import("./pages/Categories"));
 const PaymentMethods = lazy(() => import("./pages/PaymentMethods"));
@@ -28,6 +29,7 @@ const Settings = lazy(() => import("./pages/Settings"));
 const Recurring = lazy(() => import("./pages/Recurring"));
 const SmartAnalysis = lazy(() => import("./pages/SmartAnalysis"));
 const WhatIfSimulator = lazy(() => import("./pages/WhatIfSimulator"));
+const Achievements = lazy(() => import("./pages/Achievements"));
 const HelpCenter = lazy(() => import("./pages/HelpCenter"));
 
 // Password visibility button
@@ -556,6 +558,9 @@ function App() {
             case "budget":
                 currentPage = <Budget {...pageProps} />;
                 break;
+            case "savings-goals":
+                currentPage = <SavingsGoals {...pageProps} />;
+                break;
             case "profile":
                 currentPage = <MyProfile {...pageProps} />;
                 break;
@@ -570,6 +575,9 @@ function App() {
                 break;
             case "simulator":
                 currentPage = <WhatIfSimulator {...pageProps} />;
+                break;
+            case "achievements":
+                currentPage = <Achievements {...pageProps} />;
                 break;
             case "help":
                 currentPage = <HelpCenter {...pageProps} />;
